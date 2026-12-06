@@ -8,15 +8,15 @@
 <meta property="og:title" content="Mostafa Eliwa · AI Engineer">
 <meta property="og:description" content="Production AI: Arabic financial OCR, LLM/RAG systems, computer vision and AI SaaS for MENA SMEs.">
 <meta property="og:image" content="imgs/pfp.jpg">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23000'/><text x='50' y='68' font-size='56' text-anchor='middle' fill='%23fff' font-family='sans-serif'>M</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#07080d; --bg2:#0d0f17; --card:#11141f; --line:#1e2333; --text:#e8eaf2; --mute:#9aa1b6; --dim:#6b7289;
-  --a1:#7c5cff; --a2:#22d3ee; --a3:#f472b6; --ok:#34d399;
-  --grad:linear-gradient(120deg,var(--a1),var(--a2));
+  --bg:#0a0a0a; --bg2:#111; --card:#111; --line:#232323; --text:#f2f2f2; --mute:#a3a3a3; --dim:#6b6b6b;
+  --a1:#ffffff; --a2:#d4d4d4; --a3:#8a8a8a; --ok:#e5e5e5;
+  --grad:linear-gradient(#fff,#fff);
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
@@ -27,51 +27,42 @@ h1,h2,h3{font-family:"Space Grotesk",sans-serif;line-height:1.15;letter-spacing:
 .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
 
 /* background */
-.bg{position:fixed;inset:0;z-index:-1;overflow:hidden}
-.bg::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:56px 56px;opacity:.35;mask-image:radial-gradient(ellipse at 50% 0%,#000 30%,transparent 75%)}
-.orb{position:absolute;border-radius:50%;filter:blur(90px);opacity:.35;animation:float 18s ease-in-out infinite}
-.orb.o1{width:520px;height:520px;background:var(--a1);top:-180px;left:-120px}
-.orb.o2{width:440px;height:440px;background:var(--a2);top:120px;right:-160px;animation-delay:-6s}
-.orb.o3{width:360px;height:360px;background:var(--a3);top:900px;left:30%;opacity:.15;animation-delay:-12s}
-@keyframes float{0%,100%{transform:translate(0,0)}50%{transform:translate(40px,30px)}}
 
 /* nav */
-nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);background:rgba(7,8,13,.7);border-bottom:1px solid var(--line)}
+nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);background:rgba(10,10,10,.8);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
 .logo{font-family:"Space Grotesk";font-weight:700;font-size:1.15rem}
-.logo span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.logo span{color:#fff}
 .links{display:flex;gap:28px;font-size:.92rem;color:var(--mute)}
 .links a:hover{color:var(--text)}
 .btn{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:12px;font-weight:600;font-size:.92rem;transition:.2s;border:1px solid var(--line)}
-.btn.p{background:var(--grad);color:#fff;border:none;box-shadow:0 8px 30px -8px rgba(124,92,255,.6)}
-.btn.p:hover{transform:translateY(-2px);box-shadow:0 12px 36px -8px rgba(34,211,238,.6)}
-.btn.g:hover{border-color:var(--a2);color:var(--a2)}
+.btn.p{background:#fff;color:#0a0a0a;border:1px solid #fff}
+.btn.p:hover{background:#d4d4d4;border-color:#d4d4d4}
+.btn.g:hover{border-color:#fff;color:#fff}
 .btn.sm{padding:8px 14px;font-size:.85rem}
 
 /* hero */
 .hero{padding:96px 0 72px;display:grid;grid-template-columns:1.4fr .9fr;gap:48px;align-items:center}
-.pill{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border:1px solid var(--line);border-radius:999px;font-size:.82rem;color:var(--mute);background:rgba(17,20,31,.6)}
-.dot{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 0 rgba(52,211,153,.7);animation:pulse 2s infinite}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border:1px solid var(--line);border-radius:999px;font-size:.82rem;color:var(--mute);background:#111}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--ok);}
 @keyframes pulse{70%{box-shadow:0 0 0 10px rgba(52,211,153,0)}100%{box-shadow:0 0 0 0 rgba(52,211,153,0)}}
 .hero h1{font-size:clamp(2.6rem,6vw,4.4rem);margin:22px 0 18px}
-.hero h1 .g{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero h1 .g{color:#fff}
 .typed{font-family:"JetBrains Mono";color:var(--a2);font-size:1.05rem;min-height:1.6em}
-.typed::after{content:"▋";animation:blink 1s steps(1) infinite;color:var(--a1)}
+.typed::after{content:"▋";animation:blink 1s steps(1) infinite;color:#fff}
 @keyframes blink{50%{opacity:0}}
 .hero p.lead{color:var(--mute);font-size:1.08rem;max-width:560px;margin:18px 0 30px}
 .cta{display:flex;gap:12px;flex-wrap:wrap}
 .avatar{position:relative;justify-self:center}
-.ring{position:relative;padding:3px;border-radius:30px;overflow:hidden;box-shadow:0 20px 80px -20px rgba(124,92,255,.6)}
-.ring::before{content:"";position:absolute;left:50%;top:50%;width:200%;height:200%;background:conic-gradient(from 0deg,var(--a1),var(--a2),var(--a3),var(--a1));transform:translate(-50%,-50%);animation:spin 6s linear infinite}
-.ring img{display:block;width:300px;height:300px;border-radius:27px;object-fit:cover;position:relative;z-index:1}
-@keyframes spin{to{transform:translate(-50%,-50%) rotate(360deg)}}
-.avatar .tag{position:absolute;z-index:2;background:var(--card);border:1px solid var(--line);padding:8px 12px;border-radius:12px;font-size:.8rem;white-space:nowrap;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.ring img{display:block;width:300px;height:300px;border-radius:20px;object-fit:cover;border:1px solid var(--line);filter:grayscale(100%)}
+
+.avatar .tag{position:absolute;z-index:2;background:#0a0a0a;border:1px solid #2e2e2e;padding:8px 12px;border-radius:10px;font-size:.8rem;white-space:nowrap}
 .avatar .t1{left:-50px;top:30px}.avatar .t2{right:-40px;bottom:40px}
 
 /* stats */
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:40px}
 .stat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
-.stat b{font-family:"Space Grotesk";font-size:2rem;display:block;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat b{font-family:"Space Grotesk";font-size:2rem;display:block;color:#fff}
 .stat span{color:var(--mute);font-size:.88rem}
 
 section{padding:72px 0}
@@ -81,10 +72,10 @@ h2{font-size:clamp(1.9rem,4vw,2.6rem);margin:8px 0 14px}
 .sub{color:var(--mute);max-width:640px;margin-bottom:36px}
 
 /* featured */
-.feat{position:relative;border-radius:24px;padding:2px;background:linear-gradient(135deg,rgba(124,92,255,.8),rgba(34,211,238,.5),rgba(244,114,182,.5));margin-bottom:28px}
-.feat-in{background:linear-gradient(180deg,#10121c,#0b0d15);border-radius:22px;padding:36px;display:grid;grid-template-columns:1.25fr 1fr;gap:36px}
-.badge{display:inline-block;font-size:.72rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:5px 10px;border-radius:8px;background:rgba(124,92,255,.15);color:#b6a6ff;border:1px solid rgba(124,92,255,.35);margin-right:6px;margin-bottom:12px}
-.badge.c{background:rgba(52,211,153,.12);color:#6ee7b7;border-color:rgba(52,211,153,.35)}
+.feat{position:relative;border-radius:24px;padding:2px;background:#2e2e2e;margin-bottom:28px}
+.feat-in{background:#0f0f0f;border-radius:22px;padding:36px;display:grid;grid-template-columns:1.25fr 1fr;gap:36px}
+.badge{display:inline-block;font-size:.72rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:5px 10px;border-radius:8px;background:transparent;color:#d4d4d4;border:1px solid #3a3a3a;margin-right:6px;margin-bottom:12px}
+.badge.c{background:#fff;color:#0a0a0a;border-color:#fff}
 .feat h3{font-size:1.85rem;margin-bottom:12px}
 .feat p{color:var(--mute);margin-bottom:16px}
 .feat ul{list-style:none;color:var(--mute);font-size:.95rem}
@@ -94,17 +85,17 @@ h2{font-size:clamp(1.9rem,4vw,2.6rem);margin:8px 0 14px}
 .metric{background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:16px;padding:18px}
 .metric b{font-family:"Space Grotesk";font-size:1.7rem;color:#fff}
 .metric span{display:block;color:var(--dim);font-size:.8rem}
-.pipe{grid-column:1/-1;font-family:"JetBrains Mono";font-size:.78rem;color:var(--mute);background:#080a11;border:1px solid var(--line);border-radius:14px;padding:16px;line-height:1.9}
+.pipe{grid-column:1/-1;font-family:"JetBrains Mono";font-size:.78rem;color:var(--mute);background:#0a0a0a;border:1px solid var(--line);border-radius:14px;padding:16px;line-height:1.9}
 .pipe .k{color:var(--a2)}.pipe .a{color:var(--a3)}
 
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
-.tags span{font-family:"JetBrains Mono";font-size:.74rem;padding:4px 9px;border-radius:7px;background:#161a28;border:1px solid var(--line);color:#c9cde0}
+.tags span{font-family:"JetBrains Mono";font-size:.74rem;padding:4px 9px;border-radius:7px;background:#181818;border:1px solid var(--line);color:#cfcfcf}
 
 /* grid cards */
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;display:flex;flex-direction:column;transition:.25s;position:relative;overflow:hidden}
-.card::after{content:"";position:absolute;inset:0;background:radial-gradient(400px circle at var(--x,50%) var(--y,0%),rgba(124,92,255,.12),transparent 40%);opacity:0;transition:.3s;pointer-events:none}
-.card:hover{transform:translateY(-4px);border-color:#2c3350}
+.card::after{content:"";position:absolute;inset:0;background:radial-gradient(400px circle at var(--x,50%) var(--y,0%),rgba(255,255,255,.05),transparent 40%);opacity:0;transition:.3s;pointer-events:none}
+.card:hover{transform:translateY(-3px);border-color:#3a3a3a}
 .card:hover::after{opacity:1}
 .card .ic{font-size:1.8rem;margin-bottom:14px}
 .card .rank{position:absolute;top:20px;right:22px;font-family:"JetBrains Mono";color:var(--dim);font-size:.8rem}
@@ -116,7 +107,7 @@ h2{font-size:clamp(1.9rem,4vw,2.6rem);margin:8px 0 14px}
 .card.wide{grid-column:span 2}
 
 .more{margin-top:26px;display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-.more a{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border:1px solid var(--line);border-radius:14px;background:rgba(17,20,31,.5);color:var(--mute);font-size:.93rem;transition:.2s}
+.more a{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border:1px solid var(--line);border-radius:14px;background:#111;color:var(--mute);font-size:.93rem;transition:.2s}
 .more a:hover{border-color:var(--a1);color:var(--text)}
 .more a b{color:var(--text);font-weight:600}
 
@@ -128,16 +119,16 @@ h2{font-size:clamp(1.9rem,4vw,2.6rem);margin:8px 0 14px}
 
 /* timeline */
 .tl{position:relative;padding-left:28px}
-.tl::before{content:"";position:absolute;left:6px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--a1),var(--a2),transparent)}
+.tl::before{content:"";position:absolute;left:6px;top:6px;bottom:6px;width:2px;background:#2e2e2e}
 .ti{position:relative;padding-bottom:30px}
-.ti::before{content:"";position:absolute;left:-28px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--a1)}
+.ti::before{content:"";position:absolute;left:-28px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:2px solid #fff}
 .ti .when{font-family:"JetBrains Mono";font-size:.8rem;color:var(--a2)}
 .ti h4{font-family:"Space Grotesk";font-size:1.15rem;margin:4px 0}
 .ti .org{color:var(--mute);font-size:.92rem;margin-bottom:6px}
 .ti p{color:var(--mute);font-size:.93rem;max-width:720px}
 
 /* contact */
-.contact{text-align:center;border:1px solid var(--line);border-radius:28px;padding:64px 24px;background:radial-gradient(600px circle at 50% 0%,rgba(124,92,255,.18),transparent 60%),var(--bg2)}
+.contact{text-align:center;border:1px solid var(--line);border-radius:28px;padding:64px 24px;background:var(--bg2)}
 .contact h2{font-size:clamp(2rem,5vw,3rem)}
 .contact .cta{justify-content:center;margin-top:28px}
 footer{padding:36px 0;text-align:center;color:var(--dim);font-size:.85rem}
@@ -158,7 +149,7 @@ footer{padding:36px 0;text-align:center;color:var(--dim);font-size:.85rem}
 </style>
 </head>
 <body>
-<div class="bg"><div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div></div>
+
 
 <nav>
   <div class="wrap">
@@ -176,7 +167,7 @@ footer{padding:36px 0;text-align:center;color:var(--dim);font-size:.85rem}
       <span class="pill"><i class="dot"></i> Open to freelance &amp; full-time AI roles</span>
       <h1>Hi, I'm Mostafa.<br>I build <span class="g">AI that ships.</span></h1>
       <div class="typed" id="typed"></div>
-      <p class="lead">AI Engineer from Egypt 🇪🇬. I turn messy real-world data (scanned Arabic financial statements, sales sheets, ad campaigns) into production AI systems that businesses actually use. I work with LLMs &amp; RAG, OCR, computer vision and end-to-end ML.</p>
+      <p class="lead">AI Engineer from Egypt. I turn messy real-world data (scanned Arabic financial statements, sales sheets, ad campaigns) into production AI systems that businesses actually use. I work with LLMs &amp; RAG, OCR, computer vision and end-to-end ML.</p>
       <div class="cta">
         <a class="btn p" href="#work">See my work →</a>
         <a class="btn g" href="https://github.com/mostafaeliwaa" target="_blank" rel="noopener">GitHub</a>
@@ -186,8 +177,8 @@ footer{padding:36px 0;text-align:center;color:var(--dim);font-size:.85rem}
     </div>
     <div class="avatar">
       <div class="ring"><img src="imgs/pfp.jpg" alt="Mostafa Eliwa"></div>
-      <div class="tag t1">🧠 LLMs · RAG · Agents</div>
-      <div class="tag t2">📄 Arabic OCR · 99.4% precision</div>
+      <div class="tag t1">LLMs · RAG · Agents</div>
+      <div class="tag t2">Arabic OCR · 99.4% precision</div>
     </div>
   </header>
 
@@ -208,7 +199,7 @@ footer{padding:36px 0;text-align:center;color:var(--dim);font-size:.85rem}
       <div class="feat-in">
         <div>
           <span class="badge c">Client project</span><span class="badge">Financial sector · Private</span>
-          <h3>📄 Arabic Financial Statements → Excel, Automatically</h3>
+          <h3>Arabic Financial Statements → Excel, Automatically</h3>
           <p>A production OCR system I built for a client in the financial sector. It reads <b>scanned Arabic financial statements</b> (balance sheets, income statements, cash flows) and outputs a clean, audited <b>Excel workbook</b>. It knows when to stay quiet: any cell it isn't sure about goes to a human-review queue instead of being guessed.</p>
           <ul>
             <li>Fine-tuned an OCR recognizer for Arabic/Hindi numerals on a <b>synthetic data generator</b> I built: fictional companies whose numbers balance, with real-world stamps, signatures and scan noise.</li>
@@ -237,7 +228,6 @@ footer{padding:36px 0;text-align:center;color:var(--dim);font-size:.85rem}
       <!-- 2 FlowEra -->
       <article class="card wide rv">
         <span class="rank">#02</span>
-        <div class="ic">⚡</div>
         <h3>FlowEra: AI Automation for MENA SMEs</h3>
         <p>The startup I lead (it started as our graduation project). <b>AdMind</b> predicts marketing-campaign performance before, during and after launch and includes an AI marketing analyst you chat with. <b>SupplyMind</b> runs inventory, orders and invoices with an AI assistant. Built in Arabic &amp; English, Dockerized, with CI/CD to a VPS, live at floweraa.com.</p>
         <div class="tags"><span>Next.js</span><span>TypeScript</span><span>FastAPI</span><span>PostgreSQL</span><span>n8n</span><span>Llama 3.3 · Groq</span><span>Docker</span></div>
@@ -247,7 +237,6 @@ footer{padding:36px 0;text-align:center;color:var(--dim);font-size:.85rem}
       <!-- 3 Inventory -->
       <article class="card rv">
         <span class="rank">#03</span>
-        <div class="ic">📦</div>
         <h3>Retail Intelligence &amp; Inventory System</h3>
         <p>End-to-end ML platform for a real toy retailer with 13 branches across Egypt. It covers demand forecasting, automated data pipelines and restocking insights.</p>
         <div class="tags"><span>Time-series</span><span>FastAPI</span><span>Supabase</span><span>Streamlit</span></div>
@@ -257,7 +246,6 @@ footer{padding:36px 0;text-align:center;color:var(--dim);font-size:.85rem}
       <!-- 4 Marketing -->
       <article class="card rv">
         <span class="rank">#04</span>
-        <div class="ic">🎯</div>
         <h3>Marketing Intelligence Suite</h3>
         <p>Built with a real food brand's campaign data. It predicts campaign KPIs, gives in-flight optimisation decisions, classifies post-campaign success, and answers questions over campaign data with a Gemini-powered chatbot.</p>
         <div class="tags"><span>scikit-learn</span><span>Gemini</span><span>Streamlit</span><span>FastAPI</span></div>
@@ -267,7 +255,6 @@ footer{padding:36px 0;text-align:center;color:var(--dim);font-size:.85rem}
       <!-- 5 Meal planner -->
       <article class="card rv">
         <span class="rank">#05</span>
-        <div class="ic">🥙</div>
         <h3>Egyptian Meal Planner (GenAI)</h3>
         <p>Generates Egyptian meal plans that hit any calorie target, in Arabic or English. AraT5 fine-tuned with <b>LoRA + 8-bit</b> on a 3,000-example dataset I built, served through FastAPI.</p>
         <div class="tags"><span>LoRA / PEFT</span><span>AraT5</span><span>FastAPI</span></div>
@@ -277,7 +264,6 @@ footer{padding:36px 0;text-align:center;color:var(--dim);font-size:.85rem}
       <!-- 6 LinguaSense -->
       <article class="card rv">
         <span class="rank">#06</span>
-        <div class="ic">🗣️</div>
         <h3>LinguaSense</h3>
         <p>Sentiment analysis from text <i>or voice</i> in Arabic &amp; English (Whisper + fine-tuned DistilBERT), plus a <b>RAG chatbot</b> that answers business questions over thousands of customer reviews.</p>
         <div class="tags"><span>RAG</span><span>LangChain</span><span>FAISS</span><span>Llama 3.1</span><span>Whisper</span></div>
@@ -287,7 +273,6 @@ footer{padding:36px 0;text-align:center;color:var(--dim);font-size:.85rem}
       <!-- 7 Snake -->
       <article class="card rv">
         <span class="rank">#07</span>
-        <div class="ic">🐍</div>
         <h3>Snake AI: DQN from Scratch</h3>
         <p>Q-network, replay buffer, target network and ε-greedy, all built by hand in PyTorch. The trained agent averages <b>36.8</b> points vs <b>0.2</b> for random, and handles a harder obstacle map.</p>
         <div class="tags"><span>Reinforcement Learning</span><span>PyTorch</span><span>Pygame</span></div>
@@ -297,7 +282,6 @@ footer{padding:36px 0;text-align:center;color:var(--dim);font-size:.85rem}
       <!-- 8 CV -->
       <article class="card wide rv">
         <span class="rank">#08</span>
-        <div class="ic">👁️</div>
         <h3>Computer Vision Lab</h3>
         <p>A hands-free <b>head-pose controller</b> (MediaPipe face mesh + classifier), a custom <b>YOLOv8</b> detector running live on webcam, real-time <b>face verification</b> (FaceNet), and a <b>Stable Diffusion → BLIP</b> generate-then-describe pipeline.</p>
         <div class="tags"><span>OpenCV</span><span>MediaPipe</span><span>YOLOv8</span><span>DeepFace</span><span>Diffusers</span></div>
@@ -307,7 +291,6 @@ footer{padding:36px 0;text-align:center;color:var(--dim);font-size:.85rem}
       <!-- 9 MLOps -->
       <article class="card rv">
         <span class="rank">#09</span>
-        <div class="ic">🔁</div>
         <h3>Customer Satisfaction MLOps</h3>
         <p>Predicts review scores for 100k Olist orders, wrapped in a <b>ZenML</b> training and deployment pipeline with MLflow tracking and a Streamlit front end.</p>
         <div class="tags"><span>ZenML</span><span>MLflow</span><span>MLOps</span></div>
@@ -317,7 +300,6 @@ footer{padding:36px 0;text-align:center;color:var(--dim);font-size:.85rem}
       <!-- 10 DL -->
       <article class="card rv">
         <span class="rank">#10</span>
-        <div class="ic">🧠</div>
         <h3>Deep Learning Lab</h3>
         <p>A DCGAN that invents new shoe designs, Seq2Seq LSTM-with-attention summarization of news, and a GRU model for Arabic tweet sentiment.</p>
         <div class="tags"><span>GANs</span><span>Seq2Seq</span><span>TensorFlow</span></div>
@@ -327,7 +309,6 @@ footer{padding:36px 0;text-align:center;color:var(--dim);font-size:.85rem}
       <!-- 11 HCAI -->
       <article class="card rv">
         <span class="rank">#11</span>
-        <div class="ic">📖</div>
         <h3>Dyslexia-Friendly Reader</h3>
         <p>Human-centred AI tool: reads PDFs, Word, slides or photos (OCR), simplifies the text with transformers, and reads it aloud with personal reading profiles.</p>
         <div class="tags"><span>Tesseract</span><span>Transformers</span><span>gTTS</span><span>Streamlit</span></div>
@@ -336,11 +317,11 @@ footer{padding:36px 0;text-align:center;color:var(--dim);font-size:.85rem}
     </div>
 
     <div class="more rv">
-      <a href="https://github.com/mostafaeliwaa/Agri-Food-CO--Emission-Project" target="_blank" rel="noopener"><span><b>🌾 Agri-Food CO₂ Emissions</b> · ML forecasting + Power BI</span><span>↗</span></a>
-      <a href="https://github.com/mostafaeliwaa/Udemy-courses-analysis" target="_blank" rel="noopener"><span><b>📊 Udemy Courses Analysis</b> · ML + Power BI + Streamlit</span><span>↗</span></a>
-      <a href="https://github.com/mostafaeliwaa/ai-engineering-arabic" target="_blank" rel="noopener"><span><b>🇪🇬 AI Engineering in Arabic</b> · interactive study pages</span><span>↗</span></a>
-      <a href="https://github.com/mostafaeliwaa/food-delivery-time-prediction" target="_blank" rel="noopener"><span><b>🛵 Food Delivery Time</b> · exploratory analysis</span><span>↗</span></a>
-      <a href="https://github.com/mostafaeliwaa/flipkart-sales-analysis" target="_blank" rel="noopener"><span><b>🛒 Flipkart Sales</b> · EDA &amp; modelling</span><span>↗</span></a>
+      <a href="https://github.com/mostafaeliwaa/Agri-Food-CO--Emission-Project" target="_blank" rel="noopener"><span><b>Agri-Food CO₂ Emissions</b> · ML forecasting + Power BI</span><span>↗</span></a>
+      <a href="https://github.com/mostafaeliwaa/Udemy-courses-analysis" target="_blank" rel="noopener"><span><b>Udemy Courses Analysis</b> · ML + Power BI + Streamlit</span><span>↗</span></a>
+      <a href="https://github.com/mostafaeliwaa/ai-engineering-arabic" target="_blank" rel="noopener"><span><b>AI Engineering in Arabic</b> · interactive study pages</span><span>↗</span></a>
+      <a href="https://github.com/mostafaeliwaa/food-delivery-time-prediction" target="_blank" rel="noopener"><span><b>Food Delivery Time</b> · exploratory analysis</span><span>↗</span></a>
+      <a href="https://github.com/mostafaeliwaa/flipkart-sales-analysis" target="_blank" rel="noopener"><span><b>Flipkart Sales</b> · EDA &amp; modelling</span><span>↗</span></a>
       <a href="https://github.com/mostafaeliwaa?tab=repositories" target="_blank" rel="noopener"><span><b>All repositories</b> on GitHub</span><span>↗</span></a>
     </div>
   </section>
@@ -349,10 +330,10 @@ footer{padding:36px 0;text-align:center;color:var(--dim);font-size:.85rem}
     <div class="kicker rv">toolbox</div>
     <h2 class="rv">What I build with</h2>
     <div class="skills">
-      <div class="sk rv"><h4>🧠 LLMs &amp; GenAI</h4><div class="tags"><span>LangChain</span><span>RAG</span><span>FAISS</span><span>LoRA/PEFT</span><span>Hugging Face</span><span>Ollama</span><span>Groq</span><span>Gemini</span><span>Claude</span></div></div>
-      <div class="sk rv"><h4>👁️ Vision &amp; OCR</h4><div class="tags"><span>PaddleOCR</span><span>OpenCV</span><span>YOLOv8</span><span>MediaPipe</span><span>Diffusers</span><span>Tesseract</span></div></div>
-      <div class="sk rv"><h4>📈 ML &amp; Data</h4><div class="tags"><span>PyTorch</span><span>TensorFlow</span><span>scikit-learn</span><span>pandas</span><span>Polars</span><span>Power BI</span></div></div>
-      <div class="sk rv"><h4>🚀 Ship it</h4><div class="tags"><span>FastAPI</span><span>Next.js</span><span>Streamlit</span><span>PostgreSQL</span><span>Docker</span><span>n8n</span><span>ZenML</span><span>GitHub Actions</span></div></div>
+      <div class="sk rv"><h4>LLMs &amp; GenAI</h4><div class="tags"><span>LangChain</span><span>RAG</span><span>FAISS</span><span>LoRA/PEFT</span><span>Hugging Face</span><span>Ollama</span><span>Groq</span><span>Gemini</span><span>Claude</span></div></div>
+      <div class="sk rv"><h4>Vision &amp; OCR</h4><div class="tags"><span>PaddleOCR</span><span>OpenCV</span><span>YOLOv8</span><span>MediaPipe</span><span>Diffusers</span><span>Tesseract</span></div></div>
+      <div class="sk rv"><h4>ML &amp; Data</h4><div class="tags"><span>PyTorch</span><span>TensorFlow</span><span>scikit-learn</span><span>pandas</span><span>Polars</span><span>Power BI</span></div></div>
+      <div class="sk rv"><h4>Ship it</h4><div class="tags"><span>FastAPI</span><span>Next.js</span><span>Streamlit</span><span>PostgreSQL</span><span>Docker</span><span>n8n</span><span>ZenML</span><span>GitHub Actions</span></div></div>
     </div>
   </section>
 
@@ -375,7 +356,7 @@ footer{padding:36px 0;text-align:center;color:var(--dim);font-size:.85rem}
       <h2>Have a problem AI should solve?</h2>
       <p class="sub" style="margin:12px auto 0">I'm available for freelance projects and full-time AI engineering roles.</p>
       <div class="cta">
-        <a class="btn p" href="mailto:mostafaeliwa954@gmail.com">✉️ mostafaeliwa954@gmail.com</a>
+        <a class="btn p" href="mailto:mostafaeliwa954@gmail.com">mostafaeliwa954@gmail.com</a>
         <a class="btn g" href="https://www.linkedin.com/in/mostafa-eliwa-a804b1265/" target="_blank" rel="noopener">LinkedIn</a>
         <a class="btn g" href="https://github.com/mostafaeliwaa" target="_blank" rel="noopener">GitHub</a>
       </div>
@@ -383,7 +364,7 @@ footer{padding:36px 0;text-align:center;color:var(--dim);font-size:.85rem}
   </section>
 </main>
 
-<footer>© <span id="y"></span> Mostafa Eliwa · Built with care in Egypt 🇪🇬</footer>
+<footer>© <span id="y"></span> Mostafa Eliwa · Built with care in Egypt</footer>
 
 <script>
 document.getElementById('y').textContent=new Date().getFullYear();
