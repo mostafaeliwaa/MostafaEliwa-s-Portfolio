@@ -146,42 +146,9 @@ footer{padding:36px 0;text-align:center;color:var(--dim);font-size:.85rem}
   .links{display:none}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
-
-/* ---- calm color layer ---- */
-:root{--indigo:#818cf8;--teal:#2dd4bf;--rose:#f9a8d4;--amber:#fcd34d;--sky:#7dd3fc;--violet:#c4b5fd;--mint:#6ee7b7;--peach:#fdba74}
-.glow{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
-.glow i{position:absolute;border-radius:50%;filter:blur(110px);opacity:.16;animation:drift 22s ease-in-out infinite}
-.glow i:nth-child(1){width:560px;height:560px;background:var(--indigo);top:-200px;left:-160px}
-.glow i:nth-child(2){width:480px;height:480px;background:var(--teal);top:180px;right:-180px;animation-delay:-7s}
-.glow i:nth-child(3){width:420px;height:420px;background:var(--rose);top:1300px;left:20%;opacity:.10;animation-delay:-14s}
-@keyframes drift{0%,100%{transform:translate(0,0)}50%{transform:translate(50px,40px)}}
-.hero h1 .g{background:linear-gradient(90deg,var(--indigo),var(--teal));-webkit-background-clip:text;background-clip:text;color:transparent}
-.logo span{background:linear-gradient(90deg,var(--indigo),var(--teal));-webkit-background-clip:text;background-clip:text;color:transparent}
-.btn.p{background:linear-gradient(90deg,#6366f1,#14b8a6);color:#fff;border:none}
-.btn.p:hover{filter:brightness(1.08);transform:translateY(-1px)}
-.ring{padding:3px;border-radius:24px;background:linear-gradient(135deg,var(--indigo),var(--teal),var(--rose))}
-.ring img{border:none!important;border-radius:21px!important}
-.stat:nth-child(1) b{color:var(--indigo)}.stat:nth-child(2) b{color:var(--teal)}.stat:nth-child(3) b{color:var(--amber)}.stat:nth-child(4) b{color:var(--rose)}
-.stat:nth-child(1){border-top:2px solid var(--indigo)!important}.stat:nth-child(2){border-top:2px solid var(--teal)!important}.stat:nth-child(3){border-top:2px solid var(--amber)!important}.stat:nth-child(4){border-top:2px solid var(--rose)!important}
-.card{--c:var(--indigo)}
-.card::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,var(--c),transparent)}
-.card .ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.35rem;margin-bottom:14px;background:color-mix(in srgb,var(--c) 14%,transparent);border:1px solid color-mix(in srgb,var(--c) 35%,transparent)}
-.card .tags span{border-color:color-mix(in srgb,var(--c) 30%,#232323);color:color-mix(in srgb,var(--c) 55%,#e5e5e5)}
-.card .foot a{color:var(--c)!important}
-.card:hover{border-color:color-mix(in srgb,var(--c) 55%,transparent)!important}
-.card::after{background:radial-gradient(400px circle at var(--x,50%) var(--y,0%),color-mix(in srgb,var(--c) 14%,transparent),transparent 40%)!important}
-.sk:nth-child(1) h4{color:var(--indigo)}.sk:nth-child(2) h4{color:var(--teal)}.sk:nth-child(3) h4{color:var(--amber)}.sk:nth-child(4) h4{color:var(--rose)}
-.ti:nth-child(1)::before{border-color:var(--indigo)}.ti:nth-child(2)::before{border-color:var(--teal)}.ti:nth-child(3)::before{border-color:var(--amber)}.ti:nth-child(4)::before{border-color:var(--rose)}.ti:nth-child(5)::before{border-color:var(--sky)}.ti:nth-child(6)::before{border-color:var(--violet)}
-.tl::before{background:linear-gradient(var(--indigo),var(--teal),var(--rose),transparent)!important}
-.metric:nth-child(1) b{color:var(--teal)}.metric:nth-child(2) b{color:var(--indigo)}.metric:nth-child(3) b{color:var(--amber)}.metric:nth-child(4) b{color:var(--rose)}
-.feat{background:linear-gradient(135deg,var(--indigo),#262626 35%,#262626 65%,var(--teal))!important}
-.contact{background:radial-gradient(600px circle at 30% 0%,rgba(129,140,248,.14),transparent 60%),radial-gradient(600px circle at 70% 100%,rgba(45,212,191,.10),transparent 60%),var(--bg2)!important}
-.kicker{color:var(--teal)!important}
-.more a:hover{border-color:var(--teal)!important}
 </style>
 </head>
 <body>
-<div class="glow"><i></i><i></i><i></i></div>
 
 
 <nav>
@@ -259,9 +226,8 @@ footer{padding:36px 0;text-align:center;color:var(--dim);font-size:.85rem}
 
     <div class="grid">
       <!-- 2 FlowEra -->
-      <article class="card wide rv" style="--c:var(--amber)">
+      <article class="card wide rv">
         <span class="rank">#02</span>
-        <div class="ic">⚡</div>
         <h3>FlowEra: AI Automation for MENA SMEs</h3>
         <p>The startup I lead (it started as our graduation project). <b>AdMind</b> predicts marketing-campaign performance before, during and after launch and includes an AI marketing analyst you chat with. <b>SupplyMind</b> runs inventory, orders and invoices with an AI assistant. Built in Arabic &amp; English, Dockerized, with CI/CD to a VPS, live at floweraa.com.</p>
         <div class="tags"><span>Next.js</span><span>TypeScript</span><span>FastAPI</span><span>PostgreSQL</span><span>n8n</span><span>Llama 3.3 · Groq</span><span>Docker</span></div>
@@ -269,9 +235,8 @@ footer{padding:36px 0;text-align:center;color:var(--dim);font-size:.85rem}
       </article>
 
       <!-- 3 Inventory -->
-      <article class="card rv" style="--c:var(--peach)">
+      <article class="card rv">
         <span class="rank">#03</span>
-        <div class="ic">📦</div>
         <h3>Retail Intelligence &amp; Inventory System</h3>
         <p>End-to-end ML platform for a real toy retailer with 13 branches across Egypt. It covers demand forecasting, automated data pipelines and restocking insights.</p>
         <div class="tags"><span>Time-series</span><span>FastAPI</span><span>Supabase</span><span>Streamlit</span></div>
@@ -279,9 +244,8 @@ footer{padding:36px 0;text-align:center;color:var(--dim);font-size:.85rem}
       </article>
 
       <!-- 4 Marketing -->
-      <article class="card rv" style="--c:var(--rose)">
+      <article class="card rv">
         <span class="rank">#04</span>
-        <div class="ic">🎯</div>
         <h3>Marketing Intelligence Suite</h3>
         <p>Built with a real food brand's campaign data. It predicts campaign KPIs, gives in-flight optimisation decisions, classifies post-campaign success, and answers questions over campaign data with a Gemini-powered chatbot.</p>
         <div class="tags"><span>scikit-learn</span><span>Gemini</span><span>Streamlit</span><span>FastAPI</span></div>
@@ -289,9 +253,8 @@ footer{padding:36px 0;text-align:center;color:var(--dim);font-size:.85rem}
       </article>
 
       <!-- 5 Meal planner -->
-      <article class="card rv" style="--c:var(--mint)">
+      <article class="card rv">
         <span class="rank">#05</span>
-        <div class="ic">🥙</div>
         <h3>Egyptian Meal Planner (GenAI)</h3>
         <p>Generates Egyptian meal plans that hit any calorie target, in Arabic or English. AraT5 fine-tuned with <b>LoRA + 8-bit</b> on a 3,000-example dataset I built, served through FastAPI.</p>
         <div class="tags"><span>LoRA / PEFT</span><span>AraT5</span><span>FastAPI</span></div>
@@ -299,9 +262,8 @@ footer{padding:36px 0;text-align:center;color:var(--dim);font-size:.85rem}
       </article>
 
       <!-- 6 LinguaSense -->
-      <article class="card rv" style="--c:var(--sky)">
+      <article class="card rv">
         <span class="rank">#06</span>
-        <div class="ic">🗣️</div>
         <h3>LinguaSense</h3>
         <p>Sentiment analysis from text <i>or voice</i> in Arabic &amp; English (Whisper + fine-tuned DistilBERT), plus a <b>RAG chatbot</b> that answers business questions over thousands of customer reviews.</p>
         <div class="tags"><span>RAG</span><span>LangChain</span><span>FAISS</span><span>Llama 3.1</span><span>Whisper</span></div>
@@ -309,9 +271,8 @@ footer{padding:36px 0;text-align:center;color:var(--dim);font-size:.85rem}
       </article>
 
       <!-- 7 Snake -->
-      <article class="card rv" style="--c:var(--teal)">
+      <article class="card rv">
         <span class="rank">#07</span>
-        <div class="ic">🐍</div>
         <h3>Snake AI: DQN from Scratch</h3>
         <p>Q-network, replay buffer, target network and ε-greedy, all built by hand in PyTorch. The trained agent averages <b>36.8</b> points vs <b>0.2</b> for random, and handles a harder obstacle map.</p>
         <div class="tags"><span>Reinforcement Learning</span><span>PyTorch</span><span>Pygame</span></div>
@@ -319,9 +280,8 @@ footer{padding:36px 0;text-align:center;color:var(--dim);font-size:.85rem}
       </article>
 
       <!-- 8 CV -->
-      <article class="card wide rv" style="--c:var(--violet)">
+      <article class="card wide rv">
         <span class="rank">#08</span>
-        <div class="ic">👁️</div>
         <h3>Computer Vision Lab</h3>
         <p>A hands-free <b>head-pose controller</b> (MediaPipe face mesh + classifier), a custom <b>YOLOv8</b> detector running live on webcam, real-time <b>face verification</b> (FaceNet), and a <b>Stable Diffusion → BLIP</b> generate-then-describe pipeline.</p>
         <div class="tags"><span>OpenCV</span><span>MediaPipe</span><span>YOLOv8</span><span>DeepFace</span><span>Diffusers</span></div>
@@ -329,9 +289,8 @@ footer{padding:36px 0;text-align:center;color:var(--dim);font-size:.85rem}
       </article>
 
       <!-- 9 MLOps -->
-      <article class="card rv" style="--c:var(--indigo)">
+      <article class="card rv">
         <span class="rank">#09</span>
-        <div class="ic">🔁</div>
         <h3>Customer Satisfaction MLOps</h3>
         <p>Predicts review scores for 100k Olist orders, wrapped in a <b>ZenML</b> training and deployment pipeline with MLflow tracking and a Streamlit front end.</p>
         <div class="tags"><span>ZenML</span><span>MLflow</span><span>MLOps</span></div>
@@ -339,9 +298,8 @@ footer{padding:36px 0;text-align:center;color:var(--dim);font-size:.85rem}
       </article>
 
       <!-- 10 DL -->
-      <article class="card rv" style="--c:var(--rose)">
+      <article class="card rv">
         <span class="rank">#10</span>
-        <div class="ic">🧠</div>
         <h3>Deep Learning Lab</h3>
         <p>A DCGAN that invents new shoe designs, Seq2Seq LSTM-with-attention summarization of news, and a GRU model for Arabic tweet sentiment.</p>
         <div class="tags"><span>GANs</span><span>Seq2Seq</span><span>TensorFlow</span></div>
@@ -349,9 +307,8 @@ footer{padding:36px 0;text-align:center;color:var(--dim);font-size:.85rem}
       </article>
 
       <!-- 11 HCAI -->
-      <article class="card rv" style="--c:var(--sky)">
+      <article class="card rv">
         <span class="rank">#11</span>
-        <div class="ic">📖</div>
         <h3>Dyslexia-Friendly Reader</h3>
         <p>Human-centred AI tool: reads PDFs, Word, slides or photos (OCR), simplifies the text with transformers, and reads it aloud with personal reading profiles.</p>
         <div class="tags"><span>Tesseract</span><span>Transformers</span><span>gTTS</span><span>Streamlit</span></div>
